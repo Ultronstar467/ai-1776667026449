@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsha's Portfolio</title>
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #6DD5ED, #2193B0); /* Sky blue to deep blue */
+            --secondary-gradient: linear-gradient(135deg, #FFC371, #FF5F6D); /* Orange to Red */
+            --text-color: #333;
+            --background-light: #f0f8ff;
+            --card-background: #ffffff;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --border-radius: 8px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, var(--background-light), #e0eefc);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            box-sizing: border-box;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 960px;
+            background-color: var(--card-background);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            padding: 40px;
+            margin: 20px 0;
+            box-sizing: border-box;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        header p {
+            font-size: 1.2em;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: var(--text-color);
+            position: relative;
+            padding-bottom: 10px;
+            background: var(--secondary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        section h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--primary-gradient);
+            border-radius: 2px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-item {
+            background: linear-gradient(45deg, #e0f2f7, #c1e4ed);
+            padding: 15px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            font-weight: bold;
+            color: #2c3e50;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+
+        .skill-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        .project-card {
+            background: #f9f9f9;
+            border: 1px solid #eee;
+            border-radius: var(--border-radius);
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            color: #2193B0;
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+
+        .contact-info a {
+            color: #2193B0;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+
+            header h1 {
+                font-size: 2.5em;
+            }
+
+            section h2 {
+                font-size: 1.8em;
+            }
+        }
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 2em;
+            }
+            header p {
+                font-size: 1em;
+            }
+            section h2 {
+                font-size: 1.5em;
+            }
+            .skills-grid {
+                grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Harsha</h1>
+            <p>Full-Stack Developer | Innovator | Problem Solver</p>
+        </header>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm Harsha, a passionate full-stack developer with a knack for building robust and scalable web applications.
+                With a strong foundation in both front-end and back-end technologies, I enjoy bringing ideas to life from concept to deployment.
+                I thrive on learning new technologies and solving complex problems to deliver high-quality solutions.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">HTML5 & CSS3</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">React.js</div>
+                <div class="skill-item">Node.js</div>
+                <div class="skill-item">Python</div>
+                <div class="skill-item">Django/Flask</div>
+                <div class="skill-item">SQL / NoSQL</div>
+                <div class="skill-item">RESTful APIs</div>
+                <div class="skill-item">Git & GitHub</div>
+                <div class="skill-item">AWS</div>
+                <div class="skill-item">Docker</div>
+                <div class="skill-item">Responsive Design</div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-card">
+                <h3>Project Title One</h3>
+                <p>A description of the project, highlighting technologies used (e.g., React, Node.js, AWS S3 for storage, AWS Lambda for serverless functions) and its impact.</p>
+                <p><em>Technologies: React, Node.js, MongoDB, AWS S3</em></p>
+            </div>
+            <div class="project-card">
+                <h3>Project Title Two</h3>
+                <p>Another project showcasing full-stack capabilities, perhaps involving a Python backend (Django/Flask) and a PostgreSQL database deployed on AWS EC2.</p>
+                <p><em>Technologies: Python, Django, PostgreSQL, AWS EC2</em></p>
+            </div>
+            <div class="project-card">
+                <h3>Project Title Three</h3>
+                <p>An innovative project with a focus on cloud-native solutions, leveraging AWS services like DynamoDB, API Gateway, and CloudFront for a highly scalable application.</p>
+                <p><em>Technologies: HTML, CSS, JavaScript, AWS DynamoDB, AWS Lambda, API Gateway</em></p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <p>Feel free to reach out for collaborations or just to say hello!</p>
+                <p><strong>Phone:</strong> <a href="tel:7995756048">7995756048</a></p>
+                <p><strong>Email:</strong> <a href="mailto:sunrisesharsha467@gmail.com">sunrisesharsha467@gmail.com</a></p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2023 Harsha. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
